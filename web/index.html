@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Go Chat Simulator</title>
+    <link rel="stylesheet" href="/styles/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="card controls">
+        <h1>Real-Time Chat Simulator</h1>
+        <p>Concurrent rooms backed by goroutines and channels.</p>
+
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="e.g. Grace" maxlength="24" />
+
+        <label for="room">Room</label>
+        <select id="room"></select>
+
+        <button id="connect">Connect</button>
+        <small id="status">Disconnected</small>
+      </section>
+
+      <section class="card chat">
+        <div id="messages" class="messages"></div>
+
+        <form id="composer" class="composer">
+          <input
+            id="target"
+            type="text"
+            placeholder="Private target (optional)"
+            maxlength="24"
+          />
+          <input
+            id="text"
+            type="text"
+            placeholder="Type a message..."
+            autocomplete="off"
+            required
+          />
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>
